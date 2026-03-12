@@ -1,209 +1,195 @@
-# AI Interview Assistant — Human-in-Loop System with Complete State Management and Rollback
+# AI Interview Platform
 
-## 🧠 Problem Alignment
-This project addresses the **“Human-in-Loop System with Complete State Management and Rollback”** problem under the *Fullstack Engineer* track.
+AI Interview Platform is a full-stack web application that simulates a technical interview experience using artificial intelligence. The system presents interview questions, records candidate responses, evaluates answers using an AI model, and provides feedback through a dashboard.
 
-Modern AI systems often require real-time human feedback before continuing a workflow.  
-The AI Interview Assistant implements this concept by placing a human (the candidate) inside an interactive, event-driven interview system powered by AI.
+The project demonstrates how AI services can be integrated into modern web applications to automate parts of the interview process and help users practice technical interviews in an interactive environment.
 
 ---
 
-## 🎯 Overview
-The **AI Interview Assistant** is an end-to-end web application that:
-- Parses the candidate’s resume
-- Dynamically generates interview questions using the Google Gemini API
-- Simulates a live interview with timed responses
-- Evaluates answers asynchronously through AI
-- Provides immediate feedback, scoring, and performance analytics
+## Project Overview
 
-The system is **event-driven, stateful, and resilient** — capable of pausing/resuming workflows, handling delays, and supporting retries or feedback loops.
+The application allows users to participate in a simulated interview session where questions are presented one at a time. Each question has a timer, and candidates can either submit their answer or skip the question.
+
+After the interview is completed, the system evaluates responses using an AI model and generates a score along with feedback. Interview sessions are stored so users can review their performance later through the dashboard.
+
+This project focuses on combining **AI-powered evaluation with a real-time interview interface** built using modern full-stack technologies.
 
 ---
 
-## ⚙️ Architecture Overview
+## Features
 
-### 🧩 Core Components
-1. **Frontend (React + Vite + Ant Design)**
-   - Dynamic, configurable UI for interview flow
-   - Tracks current question, timer, and user responses
-   - Communicates asynchronously with backend APIs
+• Interactive interview interface 
 
-2. **Backend (Node.js + Express)**
-   - Handles orchestration logic and API routes
-   - Integrates with **Google Gemini API** for AI-driven Q&A and feedback
-   - Maintains interview state and logs for replay or retry
+• AI-generated interview questions
 
-3. **State Management & Rollback**
-   - Interview session stored in memory or database
-   - Supports reattempting questions and restarting sessions
-   - Logs AI responses and timestamps for observability
+• Timer-based response system
 
-4. **Observability & Feedback**
-   - Dashboard visualizes interview performance and AI feedback
-   - Each session includes analytics: time spent, question category, score, and AI evaluation
+• Ability to submit or skip questions
+
+• Automated answer evaluation using AI
+
+• Interview score and feedback generation
+
+• Dashboard displaying interview results
+
+• Session history with option to review or delete records
 
 ---
 
-## 🛠️ Tech Stack
-| Layer | Technology |
-|-------|-------------|
-| **Frontend** | React, Vite, Ant Design |
-| **Backend** | Node.js, Express |
-| **AI Model** | Google Gemini API |
-| **State Management** | Session store + local state tracking |
-| **Deployment** | Render (Monorepo setup) |
+## Tech Stack
+
+### Frontend
+
+* React
+* Vite
+* Tailwind CSS
+* Ant Design
+
+### Backend
+
+* Node.js
+* Express
+
+### AI Integration
+
+* Google Gemini API
+
+### Other Technologies
+
+* REST APIs
+* Session-based state handling
+* Environment variable configuration
 
 ---
 
-## 💡 Key Features
-- Real-time human–AI interaction (Human-in-Loop)
-- Stateful session management and dynamic resume/rollback
-- Asynchronous AI evaluation and feedback
-- Event-driven API design (frontend & backend decoupled)
-- Fully deployable on Render or any Node/React host
+## Project Structure
 
----
-
-## ⚙️ Evaluation Mapping
-| Evaluation Criteria | Implementation |
-|----------------------|----------------|
-| **Architecture Thinking (25%)** | Event-driven design; separate AI orchestration backend |
-| **State Model Design (20%)** | Interview progress tracked with states: pending → evaluating → completed |
-| **Frontend Configurability (15%)** | Dynamic React components render questions, timers, and feedback |
-| **Resilience & Retry Logic (15%)** | Supports session restarts and reattempts |
-| **Integration Creativity (15%)** | Gemini API integration for multi-round interview logic |
-| **Observability & Feedback Loop (10%)** | Performance dashboard and detailed answer analytics |
-
----
-
-## 🧱 Repository Structure
 ```
-ai-interview-assistant/
+ai-interview-platform
 │
-├── backend/ # Express backend
-│ ├── server.js # Main backend entry point
-│ ├── package.json # Backend dependencies
-│ ├── .env # Backend environment variables (not committed)
-│ └── public/ # Built frontend assets (copied from frontend/dist)
+├── backend
+│   ├── server.js
+│   ├── package.json
+│   └── data / API logic
 │
-├── frontend/ # React + Vite frontend
-│ ├── src/ # Frontend source code
-│ │ ├── api.js # API wrapper for backend calls
-│ │ ├── App.jsx # Main React App
-│ │ ├── pages/ # Pages (InterviewPage, DashboardPage, etc.)
-│ │ └── components/ # Reusable React components
-│ ├── package.json # Frontend dependencies
-│ ├── .env # Frontend environment variables
-│ └── dist/ # Production build (generated by Vite)
+├── frontend
+│   ├── src
+│   │   ├── components
+│   │   ├── pages
+│   │   └── api.js
+│   ├── package.json
+│   ├── tailwind.config.js
+│   └── vite.config.js
 │
-├── .gitignore # Ignore node_modules, env, build files
-├── README.md # Project documentation
-└── render.yaml # (Optional) Render configuration
+├── .gitignore
+└── README.md
 ```
----
-
-## 🚀 Demo
-**Live App:** [[https://your-ai-interview-assistant-demo-link.com](https://ai-interview-assistant-15.onrender.com/interview)](#)  
-**GitHub:** [https://github.com/Guna1610/ai-interview-assistant](https://github.com/Guna1610/ai-interview-assistant)
 
 ---
 
-## 🔮 Future Enhancements
-- Add multi-agent evaluation (HR bot + Tech bot)
-- Integrate Slack/Gmail notifications for interview summaries
-- Enable long-term analytics with MongoDB or Firebase
-- Add Lyzr SDK agent orchestration integration
+## Interview Workflow
+
+1. User starts an interview session.
+2. The backend generates interview questions using the AI model.
+3. Questions are presented one at a time with a timer.
+4. The user submits an answer or skips the question.
+5. Responses are evaluated using AI.
+6. A score and feedback summary are generated.
+7. The results are saved and displayed in the dashboard.
+
 ---
 
-## 🚀 Getting Started
+## Running the Project Locally
 
-### 1. Clone the Repository
+### Clone the Repository
+
 ```
-git clone https://github.com/Guna1610/ai-interview-assistant.git
-cd ai-interview-assistant
+git clone https://github.com/YOUR-USERNAME/ai-interview-platform.git
+cd ai-interview-platform
 ```
 
-### 2. Setup Backend
+---
+
+### Backend Setup
+
 ```
 cd backend
 npm install
 ```
-- Create a .env file in backend/ with:
-- GEMINI_API_KEY=your_google_gemini_api_key
-- NODE_ENV=production
-### Run locally:
+
+Create a `.env` file inside the backend directory:
+
+```
+GEMINI_API_KEY=your_gemini_api_key
+PORT=4000
+```
+
+Start the backend server:
+
 ```
 node server.js
 ```
 
-### 3. Setup Frontend
+---
+
+### Frontend Setup
+
 ```
 cd ../frontend
 npm install
-```
-- Create .env in frontend/:
-- VITE_API_URL=http://localhost:4000
-### Run locally:
-```
 npm run dev
 ```
-- Visit: http://localhost:5173
 
-## 🌐 Deployment on Render
-This repo is already configured for monorepo deployment:
+Open the application in your browser:
 
-Build Command:
 ```
-cd frontend && npm ci && npm run build && cd ../backend && npm ci && mkdir -p public && cp -r ../frontend/dist/* public/
+http://localhost:5173
 ```
 
-Start Command:
-```
-node server.js
-```
-
-### Environment Variables (Render Dashboard → Environment):
-
-- GEMINI_API_KEY=your_google_gemini_api_key
-- NODE_ENV=production
-- VITE_API_URL=https://your-service-name.onrender.com
-- Render automatically serves the React build from /backend/public and proxies API calls to Express.
-
 ---
-## 📸 Screenshots
-<img width="1918" height="912" alt="Screenshot 2025-10-02 121718" src="https://github.com/user-attachments/assets/5bf70ab8-6aa0-4c11-b44a-f7bbf758d684" />
-<img width="1919" height="912" alt="Screenshot 2025-10-02 121823" src="https://github.com/user-attachments/assets/6e46f6fb-c861-4f8d-9fe7-af7e7466f816" />
-<img width="1918" height="909" alt="Screenshot 2025-10-02 121755" src="https://github.com/user-attachments/assets/683d2d4b-5939-46c2-a1aa-59520c29970b" />
-<img width="1901" height="921" alt="Screenshot 2025-10-02 121733" src="https://github.com/user-attachments/assets/bfe7540e-d2b9-4321-9130-1c85ad0d178b" />
-<img width="1919" height="904" alt="Screenshot 2025-10-02 122335" src="https://github.com/user-attachments/assets/33dc691e-ea47-4324-93e9-073ff60d8a0f" />
-<img width="1919" height="914" alt="Screenshot 2025-10-02 122126" src="https://github.com/user-attachments/assets/e3b80e94-9697-4c07-9937-978590d44444" />
-<img width="1919" height="904" alt="Screenshot 2025-10-02 122114" src="https://github.com/user-attachments/assets/9a09970c-ca6d-4e28-bb37-9b85510a5f24" />
-<img width="1919" height="916" alt="Screenshot 2025-10-02 121849" src="https://github.com/user-attachments/assets/1fa06430-4611-494f-9c4d-090aa8f733ab" />
-<img width="1917" height="904" alt="Screenshot 2025-10-02 121836" src="https://github.com/user-attachments/assets/0324cd47-36c3-4153-a9e2-b4d33e6c5f03" />
 
----
-## 🤝 Contributing
-- Fork the repo
-- Create a new branch (feature-xyz)
-- Commit changes and push
-- Open a Pull Request
+## Screenshots
+
+
+* Interview start page
+  <img width="1920" height="912" alt="1" src="https://github.com/user-attachments/assets/caac06ec-d8a5-41f4-8aa5-fd56c9b9f81b" />
+
+* Resume information page
+  <img width="1920" height="904" alt="2" src="https://github.com/user-attachments/assets/ae31fe1d-9be6-49af-8622-e157d07a7f0c" />
+
+* Interview question interface
+  <img width="1920" height="921" alt="4" src="https://github.com/user-attachments/assets/494ccccd-0c56-4069-921b-37cd15cb2cd2" />
+
+  
+  
+* Dashboard with interview results
+  <img width="1920" height="907" alt="5 (2)" src="https://github.com/user-attachments/assets/ddcb3385-e05d-428f-a05d-90e72dc6e075" />
+
+* AI feedback or scoring view
+  <img width="1920" height="832" alt="6" src="https://github.com/user-attachments/assets/b77341ec-300a-401c-9025-a2c04b37d713" />
+
 
 ---
 
-## 🚀 Demo
-**Live App:** [https://your-ai-interview-assistant-demo-link.com](#)  
-**GitHub:** [https://github.com/Guna1610/ai-interview-assistant](https://github.com/Guna1610/ai-interview-assistant)
+## Possible Future Improvements
+
+* Support for multiple interview domains (frontend, backend, algorithms)
+* User authentication and profile management
+* Persistent database storage for interview sessions
+* More detailed AI feedback and scoring metrics
+* Exportable interview reports
 
 ---
 
-## 🔮 Future Enhancements
-- Add multi-agent evaluation (HR bot + Tech bot)
-- Integrate Slack/Gmail notifications for interview summaries
-- Enable long-term analytics with MongoDB or Firebase
-- Add Lyzr SDK agent orchestration integration
+## Author
+
+Sushrusha Palla
+GitHub: https://github.com/sushrusha07
+
+This project was built as part of learning full-stack development and exploring how AI models can be integrated into web applications.
 
 ---
 
-## 📜 License
-MIT License — free to use and modify
+## License
 
+This project is available for educational and demonstration purposes.
