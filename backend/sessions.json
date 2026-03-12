@@ -1,0 +1,219 @@
+[
+  {
+    "id": "s-1773313289572",
+    "createdAt": 1773313313538,
+    "candidate": {
+      "name": "SUSHRUSHA PALLA",
+      "email": "Sushrusha2005@gmail.com",
+      "phone": "6305605739"
+    },
+    "questions": [
+      {
+        "id": 1,
+        "text": "What is JSX and why do we use it in React?",
+        "timeLimit": 20
+      },
+      {
+        "id": 2,
+        "text": "Explain the difference between props and state in React.",
+        "timeLimit": 20
+      },
+      {
+        "id": 3,
+        "text": "How would you manage side-effects in a React application?",
+        "timeLimit": 60
+      },
+      {
+        "id": 4,
+        "text": "Describe how you would design an authentication flow for a React + Node.js app.",
+        "timeLimit": 60
+      },
+      {
+        "id": 5,
+        "text": "How would you optimize a slow React app that re-renders too often?",
+        "timeLimit": 120
+      },
+      {
+        "id": 6,
+        "text": "Explain how you would design a scalable REST API for a job-matching platform.",
+        "timeLimit": 120
+      }
+    ],
+    "answers": {
+      "0": {
+        "text": "fugy",
+        "submittedAt": 1773313295551
+      },
+      "1": {
+        "text": "Skipped",
+        "skipped": true,
+        "submittedAt": 1773313297524
+      },
+      "2": {
+        "text": "ftugh",
+        "submittedAt": 1773313300968
+      },
+      "3": {
+        "text": "gfjuuhb",
+        "submittedAt": 1773313305105
+      },
+      "4": {
+        "text": "yhjgy",
+        "submittedAt": 1773313309365
+      },
+      "5": {
+        "text": "jhuhkjn",
+        "submittedAt": 1773313312797
+      }
+    },
+    "aiResult": {
+      "perAnswer": [
+        {
+          "index": 0,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 1,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 2,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 3,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 4,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 5,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        }
+      ],
+      "overall": {
+        "score": 30,
+        "summary": "Fallback heuristic evaluation."
+      }
+    },
+    "completedAt": 1773313313532
+  },
+  {
+    "id": "s-1773314387747",
+    "createdAt": 1773314441320,
+    "candidate": {
+      "name": "SUSHRUSHA PALLA",
+      "email": "Sushrusha2005@gmail.com",
+      "phone": "6305605739"
+    },
+    "questions": [
+      {
+        "id": 1,
+        "text": "What is JSX and why do we use it in React?",
+        "timeLimit": 20
+      },
+      {
+        "id": 2,
+        "text": "Explain the difference between props and state in React.",
+        "timeLimit": 20
+      },
+      {
+        "id": 3,
+        "text": "How would you manage side-effects in a React application?",
+        "timeLimit": 60
+      },
+      {
+        "id": 4,
+        "text": "Describe how you would design an authentication flow for a React + Node.js app.",
+        "timeLimit": 60
+      },
+      {
+        "id": 5,
+        "text": "How would you optimize a slow React app that re-renders too often?",
+        "timeLimit": 120
+      },
+      {
+        "id": 6,
+        "text": "Explain how you would design a scalable REST API for a job-matching platform.",
+        "timeLimit": 120
+      }
+    ],
+    "answers": {
+      "0": {
+        "text": "sbi",
+        "submittedAt": 1773314413934
+      },
+      "1": {
+        "text": "props and stats in react are",
+        "submittedAt": 1773314437613
+      },
+      "2": {
+        "text": "Skipped",
+        "skipped": true,
+        "submittedAt": 1773314439380
+      },
+      "3": {
+        "text": "Skipped",
+        "skipped": true,
+        "submittedAt": 1773314439824
+      },
+      "4": {
+        "text": "Skipped",
+        "skipped": true,
+        "submittedAt": 1773314439974
+      },
+      "5": {
+        "text": "Skipped",
+        "skipped": true,
+        "submittedAt": 1773314440152
+      }
+    },
+    "aiResult": {
+      "perAnswer": [
+        {
+          "index": 0,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 1,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 2,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 3,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 4,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        },
+        {
+          "index": 5,
+          "score": 3,
+          "feedback": "Short or missing detail"
+        }
+      ],
+      "overall": {
+        "score": 30,
+        "summary": "Fallback heuristic evaluation."
+      }
+    },
+    "completedAt": 1773314441314
+  }
+]
